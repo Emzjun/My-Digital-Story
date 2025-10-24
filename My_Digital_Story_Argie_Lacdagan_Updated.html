@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Digital Story — Argie Vidal Lacdagan</title>
+  <meta name="description" content="Personal website / digital biography of Argie Vidal Lacdagan — Aspiring Marketer." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --accent: #2563eb; }
+    .hero-bg { background: linear-gradient(120deg, rgba(37,99,235,0.08), rgba(16,185,129,0.03)); }
+    .glass { backdrop-filter: blur(6px); background-color: rgba(255,255,255,0.6); }
+    .slide-up { transform: translateY(6px); transition: transform .35s ease, opacity .35s ease; opacity: 0; }
+    .slide-up.visible { transform: translateY(0); opacity: 1; }
+  </style>
+</head>
+<body class="antialiased text-gray-800 bg-gray-50">
+  <header class="sticky top-0 z-40 bg-white/80 backdrop-blur glass border-b">
+    <div class="max-w-5xl mx-auto px-6 py-3 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-full bg-gradient-to-br from-blue-500 to-green-400 flex items-center justify-center text-white font-semibold">AV</div>
+        <div>
+          <h1 class="text-lg font-semibold">My Digital Story</h1>
+          <p class="text-xs text-gray-500">Argie Vidal Lacdagan</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex gap-6 text-sm text-gray-600">
+        <a href="#home" class="hover:text-gray-900">Home</a>
+        <a href="#about" class="hover:text-gray-900">About</a>
+        <a href="#portfolio" class="hover:text-gray-900">Portfolio</a>
+        <a href="#goals" class="hover:text-gray-900">Goals</a>
+        <a href="#contact" class="hover:text-gray-900">Contact</a>
+      </nav>
+      <button id="mobileMenuBtn" class="md:hidden p-2 rounded-md hover:bg-gray-100">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden border-t bg-white">
+      <div class="px-6 py-4 flex flex-col gap-3">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#goals">Goals</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-6 py-10">
+    <section id="home" class="hero-bg rounded-2xl p-8 md:p-12 grid md:grid-cols-3 gap-6 items-center">
+      <div class="md:col-span-2">
+        <h2 class="text-3xl md:text-4xl font-extrabold">Argie Vidal Lacdagan</h2>
+        <p class="mt-2 text-indigo-600 font-semibold">Aspiring Marketer • Driven by Ideas • Focused on Growth</p>
+        <p class="mt-4 text-gray-700 max-w-2xl">I graduated from Tumpagon National High School (Senior High). I'm the middle child among five siblings. I love playing basketball and hanging out with friends — and I'm building my professional path in marketing through school projects and community involvement.</p>
+
+        <div class="mt-6 flex gap-3">
+          <a href="#portfolio" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-indigo-600 text-white text-sm font-medium">See my portfolio</a>
+          <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border text-sm">Contact me</a>
+        </div>
+      </div>
+
+      <div class="flex justify-center md:justify-end">
+        <img src="ef419d2b-7791-411a-aa5c-46025e9734d7.jpg" alt="Argie Vidal Lacdagan" class="w-44 h-44 rounded-2xl object-cover shadow-lg border-4 border-white" />
+      </div>
+    </section>
+
+    <section id="about" class="mt-10 p-6 bg-white rounded-2xl border">
+      <h3 class="text-2xl font-bold">About Me</h3>
+      <div class="mt-4 grid md:grid-cols-2 gap-6">
+        <div>
+          <p class="text-gray-700">I live in Tumpagon, Cagayan de Oro City. I'm currently a second year student at PHINMA — Cagayan de Oro College, taking a Bachelor of Science in Business Administration, major in Marketing Administration.</p>
+          <h4 class="mt-4 font-semibold">Experience & Activities</h4>
+          <ul class="list-disc list-inside text-gray-700 mt-2">
+            <li>Katipunan ng Kabataan — Member</li>
+            <li>IP Youth Member</li>
+            <li>SK Volunteer</li>
+            <li>School projects focusing on marketing and community outreach</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold">Strengths & Interests</h4>
+          <p class="mt-2 text-gray-700">I enjoy teamwork, creative problem-solving, and connecting with people. My skills include basic marketing concepts, event participation, and communication. Outside of academics I love basketball and spending time with friends.</p>
+          <h4 class="mt-4 font-semibold">My Journey</h4>
+          <p class="mt-2 text-gray-700">Growing up as the middle child in a large family taught me responsibility and adaptability. Taking part in youth organizations and school projects sparked my interest in marketing and community service — a path I continue to build through study and hands-on involvement.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="mt-10 p-6 bg-white rounded-2xl border">
+      <h3 class="text-2xl font-bold">Portfolio & Achievements</h3>
+      <p class="mt-2 text-gray-700">Below are highlights of my involvement and outputs. Add links, images or files here later to showcase specific projects.</p>
+
+      <div class="mt-6 grid sm:grid-cols-2 gap-4">
+        <article class="p-4 border rounded-lg bg-gray-50">
+          <h4 class="font-semibold">Community Involvement — Katipunan ng Kabataan</h4>
+          <p class="mt-1 text-sm text-gray-600">Volunteer activities and community outreach.</p>
+        </article>
+
+        <article class="p-4 border rounded-lg bg-gray-50">
+          <h4 class="font-semibold">IP Youth Member</h4>
+          <p class="mt-1 text-sm text-gray-600">Participation in youth-led programs and events.</p>
+        </article>
+
+        <article class="p-4 border rounded-lg bg-gray-50">
+          <h4 class="font-semibold">SK Volunteer</h4>
+          <p class="mt-1 text-sm text-gray-600">Local youth council volunteering and support roles.</p>
+        </article>
+
+        <article class="p-4 border rounded-lg bg-gray-50">
+          <h4 class="font-semibold">School Projects</h4>
+          <p class="mt-1 text-sm text-gray-600">Marketing-themed assignments, group projects, and creative outputs.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="goals" class="mt-10 p-6 bg-white rounded-2xl border">
+      <h3 class="text-2xl font-bold">Future Goals</h3>
+      <p class="mt-3 text-gray-700">I aspire to become a marketing professional who builds meaningful campaigns and helps communities through thoughtful outreach. I want to continue learning marketing strategies, gain experience with real projects, and eventually work in a role that blends creativity and impact.</p>
+      <ul class="mt-4 list-decimal list-inside text-gray-700">
+        <li>Complete my degree in Marketing Administration.</li>
+        <li>Gain practical experience through internships or part-time roles.</li>
+        <li>Build a portfolio of marketing projects and creative works.</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="mt-10 p-6 bg-white rounded-2xl border">
+      <h3 class="text-2xl font-bold">Contact</h3>
+      <p class="mt-2 text-gray-700">I'd love to connect — feel free to reach out by email or phone.</p>
+
+      <div class="mt-4 grid sm:grid-cols-2 gap-4">
+        <div class="p-4 border rounded-lg">
+          <p class="text-sm text-gray-600">Email</p>
+          <a class="block mt-1 text-indigo-600 font-medium" href="mailto:arvi.lacdagan.coc@phinmaed.com">arvi.lacdagan.coc@phinmaed.com</a>
+
+          <p class="text-sm text-gray-600 mt-3">Mobile</p>
+          <a class="block mt-1 text-gray-800 font-medium" href="tel:+639657924208">+63 965 792 4208</a>
+
+          <p class="text-sm text-gray-600 mt-3">Location</p>
+          <p class="mt-1 text-gray-700">Tumpagon, Cagayan de Oro City</p>
+        </div>
+
+        <form class="p-4 border rounded-lg" onsubmit="event.preventDefault(); alert('This form currently opens your email client.\nOr paste this message into your preferred email app.'); location.href='mailto:arvi.lacdagan.coc@phinmaed.com?subject=Contact%20from%20My%20Digital%20Story&body=' + encodeURIComponent(document.getElementById('msg').value)">
+          <label class="text-sm text-gray-600">Message</label>
+          <textarea id="msg" required class="mt-2 w-full rounded-md border px-3 py-2" rows="5" placeholder="Hi Argie — I saw your site and..."></textarea>
+          <div class="mt-3 flex gap-2">
+            <button type="submit" class="px-3 py-2 rounded-md bg-indigo-600 text-white">Send (open email)</button>
+            <button type="button" onclick="copyEmail()" class="px-3 py-2 rounded-md border">Copy email</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="mt-10 py-6 text-center text-sm text-gray-500">
+      © <span id="year"></span> Argie Vidal Lacdagan — My Digital Story
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileBtn.addEventListener('click', ()=> mobileMenu.classList.toggle('hidden'));
+    function copyEmail(){ navigator.clipboard.writeText('arvi.lacdagan.coc@phinmaed.com').then(()=> alert('Email copied to clipboard')) }
+    const revealEls = document.querySelectorAll('section, article');
+    const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible'); }) }, {threshold: 0.08});
+    revealEls.forEach(el=>{ el.classList.add('slide-up'); io.observe(el); });
+  </script>
+</body>
+</html>
